@@ -209,6 +209,8 @@
               <p class="text-sm font-extrabold text-slate-800 leading-relaxed whitespace-pre-line" x-text="currentQuestion.text"></p>
             </div>
             <template x-if="currentQuestion.photoUrl"><img :src="currentQuestion.photoUrl" class="w-full max-h-48 object-cover rounded-2xl border-2 border-blue-200 mb-2"></template>
+            <template x-if="currentQuestion.videoUrl"><iframe :src="currentQuestion.videoUrl" allow="autoplay" allowfullscreen class="w-full h-48 rounded-2xl border-2 border-blue-200 mb-2"></iframe></template>
+            <template x-if="currentQuestion.audioUrl"><iframe :src="currentQuestion.audioUrl" allow="autoplay" class="w-full h-16 rounded-2xl border-2 border-blue-200 mb-2"></iframe></template>
           </div>
 
           <div class="space-y-2 my-2">
@@ -314,7 +316,7 @@
   </main>
 
   <script>
-    const GOOGLE_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxVwTVE--IVMXa1r8fl24GdZBPVJYUnJmIxZDMQVpxmTJnIl3Z5gQAo50gm0-MGzuIQMQ/exec";
+    const GOOGLE_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyhNHYV41fDhno29IY96vZnYs8Orrmusavv3FuswbqrSoEHIxCtcX_R_6HsH0-viFwtCw/exec";
 
     function playQuizApp() {
       return {
